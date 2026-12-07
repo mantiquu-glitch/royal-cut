@@ -1,0 +1,20 @@
+backend:
+  name: github
+  repo: Matik21!/royal-cut
+  branch: main
+
+media_folder: "assets"
+public_folder: "/assets"
+
+collections:
+  - name: "ustawienia"
+    label: "Ustawienia strony"
+    files:
+      - name: "glowne"
+        label: "Dane salonu"
+        file: "content/ustawienia.json"
+        fields:
+          - { label: "Nazwa salonu", name: "nazwa", widget: "string" }
+          - { label: "Telefon", name: "telefon", widget: "string" }
+          - { label: "Adres", name: "adres", widget: "string" }
+          - { label: "Instagram", name: "instagram", widget: "string" }
