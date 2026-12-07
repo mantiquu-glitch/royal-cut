@@ -1,6 +1,5 @@
 backend:
-  name: github
-  repo: Matik21!/royal-cut
+  name: git-gateway
   branch: main
 
 media_folder: "assets"
